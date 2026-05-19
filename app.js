@@ -1636,8 +1636,8 @@
       { match: "usgbc", path: "gitlogos/USGBC.png" },
       { match: "baldwin hills 6", path: "gitlogos/Baldwin hills 6 Miles.png" },
       { match: "baldwin", path: "gitlogos/Baldwin hills.png" },
-      { match: "alley bloom", path: "gitlogos/Alley Bloom.png" },
-      { match: "ally bloom", path: "gitlogos/Alley Bloom.png" },
+      { match: "alley bloom", path: "gitlogos/PUHC Alley Bloom.png" },
+      { match: "ally bloom", path: "gitlogos/PUHC Alley Bloom.png" },
       { match: "reclamation", path: "gitlogos/ASU RECLAMATION.png" },
       { match: "asu", path: "gitlogos/ASU RECLAMATION.png" },
     ];
